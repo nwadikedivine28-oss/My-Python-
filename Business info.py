@@ -1,0 +1,10 @@
+Bname= str(input('What us your Business name? '))
+Prodname = str(input('Your Product name? '))
+price = float(input('Whats the price? '))
+Amtps = int(input('Number of product sold? '))
+totalsales = price + Amtps
+print('My Business name is', Bname )
+print('My Product name is', Prodname )
+print('My Product price is', '$',+ price )
+print('Total product sold is', Amtps )
+print( "Total price is", '$',totalsales )
